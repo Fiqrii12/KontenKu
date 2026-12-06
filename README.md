@@ -43,5 +43,5 @@ tempat pengguna memilih gambar tersebut.
 
 - Nama: Fiqri Alwan
 - NIM: 240170153
-- Mata kuliah: Mobile Programming
+- Mata kuliah: Pemrograman Mobile A5
 - Jenis tugas: Proyek Ujian Akhir Semester
