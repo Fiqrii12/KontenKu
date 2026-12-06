@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="kk_primary">#93B4FF</color>
+    <color name="kk_on_primary">#102A56</color>
+    <color name="kk_primary_container">#1E3358</color>
+
+    <color name="kk_background">#0F172A</color>
+    <color name="kk_surface">#19243A</color>
+    <color name="kk_text">#EDF2FF</color>
+    <color name="kk_muted">#ACBBD2</color>
+    <color name="kk_outline">#33435D</color>
+
+    <color name="kk_idea">#93B4FF</color>
+    <color name="kk_progress">#F5CB75</color>
+    <color name="kk_ready">#72D3E9</color>
+    <color name="kk_published">#87DBAA</color>
+
+</resources>

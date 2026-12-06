@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ThemeOverlay.KontenKu.StudioDialog"
+        parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/studio_surface</item>
+        <item name="colorOnSurface">@color/studio_ink</item>
+        <item name="colorOnSurfaceVariant">@color/studio_ink</item>
+        <item name="colorPrimary">@color/studio_ink</item>
+    </style>
+
+</resources>

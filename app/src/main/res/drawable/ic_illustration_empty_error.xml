@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Background Accents -->
+    <!-- Star (Yellow) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M26,30 L29,22 L37,19 L29,16 L26,8 L23,16 L15,19 L23,22 Z" />
+
+    <!-- Disconnected Cross Accent (Coral) -->
+    <path
+        android:strokeColor="#FF907D"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M168,24 L180,36 M180,24 L168,36" />
+
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M168,24 L180,36 M180,24 L168,36" />
+
+    <!-- Cloud Shadow -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M52,66 C42,66 34,74 34,84 C34,88 36,92 39,95 L163,95 C168,92 170,86 170,80 C170,70 162,62 152,62 C150,62 148,63 146,64 C140,52 128,44 114,44 C100,44 88,52 82,64 C78,61 73,60 68,60 C60,60 54,62 52,66 Z" />
+
+    <!-- Cloud Main Body (Surface Paper White) -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M46,60 C36,60 28,68 28,78 C28,82 30,86 33,89 L157,89 C162,86 164,80 164,74 C164,64 156,56 146,56 C144,56 142,57 140,58 C134,46 122,38 108,38 C94,38 82,46 76,58 C72,55 67,54 62,54 C54,54 48,56 46,60 Z" />
+
+    <!-- Lightning Bolt Disconnect Accent (Yellow) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M98,14 L78,60 L96,60 L86,104 L114,52 L96,52 Z" />
+
+    <!-- Warning Alert Badge (Coral Triangle) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M144,136 L174,136 L159,106 Z" />
+
+    <!-- Warning Exclamation Mark inside Triangle -->
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M159,115 L159,124" />
+
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M159,129 A1.5,1.5 0 1,0 159,132 A1.5,1.5 0 1,0 159,129 Z" />
+
+    <!-- Retry Refresh Badge (Mint Circle with Arrow on Left Bottom) -->
+    <path
+        android:fillColor="#78D9BC"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M52,142 A18,18 0 1,0 52,106 A18,18 0 1,0 52,142 Z" />
+
+    <!-- Circular Arrow inside Mint Badge -->
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,124 A10,10 0 1,1 58,130" />
+
+    <path
+        android:fillColor="#211F20"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M60,124 L62,132 L54,130 Z" />
+
+</vector>

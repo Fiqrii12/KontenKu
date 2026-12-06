@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Background Accents -->
+    <!-- Star Accent (Mint) -->
+    <path
+        android:fillColor="#78D9BC"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M25,28 L28,19 L37,16 L28,13 L25,4 L22,13 L13,16 L22,19 Z" />
+
+    <!-- Plus Accent (Yellow) -->
+    <path
+        android:strokeColor="#FFD15A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M168,26 L180,26 M174,20 L174,32" />
+
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M168,26 L180,26 M174,20 L174,32" />
+
+    <!-- Document Shadow -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M48,34 L138,34 L138,134 L48,134 Z" />
+
+    <!-- Search Target Document Body -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M42,28 L132,28 L132,128 L42,128 Z" />
+
+    <!-- Header bar on Document (Coral) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M42,28 L132,28 L132,46 L42,46 Z" />
+
+    <!-- Document Content Placeholder Skeleton Lines -->
+    <path
+        android:strokeColor="#58534E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,58 L110,58 M54,68 L96,68 M54,78 L118,78 M54,88 L86,88 M54,98 L104,98" />
+
+    <!-- Magnifying Glass Shadow Handle & Glass -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M148,124 L168,144 L158,154 L138,134 Z" />
+
+    <!-- Magnifying Glass Handle (Coral) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M142,118 L162,138 L152,148 L132,128 Z" />
+
+    <!-- Magnifying Glass Outer Circle (Blue Lens Rim) -->
+    <path
+        android:fillColor="#8AC7FF"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M110,90 A36,36 0 1,0 110,18 A36,36 0 1,0 110,90 Z" />
+
+    <!-- Lens Reflection Cut -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:pathData="M124,34 A24,24 0 0,0 96,38 A28,28 0 0,1 128,66 A24,24 0 0,0 124,34 Z" />
+
+    <!-- Question Mark / Not Found Badge inside Lens (Yellow) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M110,72 A18,18 0 1,0 110,36 A18,18 0 1,0 110,72 Z" />
+
+    <!-- Question Mark Text Glyph in Lens -->
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M104,48 C104,44 116,44 116,51 C116,56 110,57 110,61" />
+
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M110,66 A1.5,1.5 0 1,0 110,69 A1.5,1.5 0 1,0 110,66 Z" />
+
+</vector>

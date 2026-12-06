@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Accents -->
+    <!-- Star 1 (Yellow) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M24,32 L27,24 L35,21 L27,18 L24,10 L21,18 L13,21 L21,24 Z" />
+
+    <!-- Star 2 (Coral) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M174,124 L177,116 L185,113 L177,110 L174,102 L171,110 L163,113 L171,116 Z" />
+
+    <!-- Photo Card Shadow -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M42,28 L162,28 L162,138 L42,138 Z" />
+
+    <!-- Main Photo Frame Card Body -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M36,22 L156,22 L156,132 L36,132 Z" />
+
+    <!-- Inner Photo Canvas Area (Blue Tint) -->
+    <path
+        android:fillColor="#8AC7FF"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M48,34 L144,34 L144,108 L48,108 Z" />
+
+    <!-- Sun Icon (Yellow) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M124,56 A12,12 0 1,0 124,32 A12,12 0 1,0 124,56 Z" />
+
+    <!-- Back Mountain (Coral) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M84,108 L114,64 L144,108 Z" />
+
+    <!-- Front Mountain (Mint) -->
+    <path
+        android:fillColor="#78D9BC"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M48,108 L84,54 L120,108 Z" />
+
+    <!-- Corner Photo Mounting Brackets -->
+    <!-- Top Left -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M44,30 L56,30 L44,42 Z" />
+
+    <!-- Top Right -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M148,30 L148,42 L136,30 Z" />
+
+    <!-- Bottom Caption Bar -->
+    <path
+        android:strokeColor="#58534E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M52,118 L104,118 M118,118 L140,118" />
+
+    <!-- Plus / Add Image Badge (Yellow Badge on Bottom Right) -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M156,128 A16,16 0 1,0 156,96 A16,16 0 1,0 156,128 Z" />
+
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M148,112 L164,112 M156,104 L156,120" />
+
+</vector>

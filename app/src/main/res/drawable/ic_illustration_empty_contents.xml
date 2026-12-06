@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Sparkle Stars Background -->
+    <!-- Star 1 (Blue) -->
+    <path
+        android:fillColor="#8AC7FF"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M30,35 L33,25 L43,22 L33,19 L30,9 L27,19 L17,22 L27,25 Z" />
+
+    <!-- Star 2 (Mint) -->
+    <path
+        android:fillColor="#78D9BC"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M165,30 L168,22 L176,19 L168,16 L165,8 L162,16 L154,19 L162,22 Z" />
+
+    <!-- Plus accent -->
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M22,110 L34,110 M28,104 L28,116" />
+
+    <!-- Dot accent -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="1.5"
+        android:pathData="M172,112 A5,5 0 1,0 182,112 A5,5 0 1,0 172,112 Z" />
+
+    <!-- Shadow for Box -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M49,74 L159,74 L159,144 L49,144 Z" />
+
+    <!-- Box Base Container -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M44,68 L154,68 L154,138 L44,138 Z" />
+
+    <!-- Box Front Pocket Panel -->
+    <path
+        android:fillColor="#8AC7FF"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M44,92 L154,92 L154,138 L44,138 Z" />
+
+    <!-- Studio Box Tag / Label -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:pathData="M78,106 L120,106 L120,124 L78,124 Z" />
+
+    <!-- Dashed Line inside tag -->
+    <path
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M86,115 L112,115" />
+
+    <!-- Floating Empty Content Document Shadow -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M74,26 L126,26 L134,34 L134,84 L74,84 Z" />
+
+    <!-- Floating Empty Content Document Body -->
+    <path
+        android:fillColor="#FFFDFA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M70,22 L122,22 L130,30 L130,80 L70,80 Z" />
+
+    <!-- Folded Paper Corner -->
+    <path
+        android:fillColor="#F8F3EA"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M122,22 L122,30 L130,30 Z" />
+
+    <!-- Document Placeholder Lines -->
+    <path
+        android:strokeColor="#58534E"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M80,38 L114,38 M80,48 L120,48 M80,58 L106,58" />
+
+    <!-- Pencil Accent Shadow -->
+    <path
+        android:fillColor="#211F20"
+        android:pathData="M136,54 L150,40 L158,48 L144,62 Z" />
+
+    <!-- Pencil Body (Coral) -->
+    <path
+        android:fillColor="#FF907D"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M132,50 L146,36 L154,44 L140,58 Z" />
+
+    <!-- Pencil Tip -->
+    <path
+        android:fillColor="#FFD15A"
+        android:strokeColor="#211F20"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M132,50 L126,56 L140,58 Z" />
+
+</vector>

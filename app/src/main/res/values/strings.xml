@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nama aplikasi -->
+    <string name="app_name">KontenKu</string>
+    <string name="auth_tagline">Rencanakan ide. Wujudkan konten.</string>
+
+    <!-- Login dan registrasi -->
+    <string name="login_title">Selamat datang kembali</string>
+    <string name="register_title">Buat akun KontenKu</string>
+
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_hint">Konfirmasi password</string>
+
+    <string name="login_action">Masuk</string>
+    <string name="register_action">Daftar</string>
+    <string name="to_register">Belum punya akun? Daftar</string>
+    <string name="to_login">Sudah punya akun? Masuk</string>
+    <string name="logout_action">Keluar</string>
+
+    <string name="welcome_title">Berhasil masuk!</string>
+    <string name="welcome_body">Akun: %1$s\n\nSelamat datang di ruang kreatifmu.</string>
+    <string name="loading_auth">Sedang memproses…</string>
+
+    <!-- Pesan autentikasi -->
+    <string name="error_email">Masukkan alamat email yang valid.</string>
+    <string name="error_password_empty">Password wajib diisi.</string>
+    <string name="error_password_short">Password minimal 6 karakter.</string>
+    <string name="error_confirm">Konfirmasi password tidak sama.</string>
+    <string name="error_credentials">Email atau password salah. Periksa kembali.</string>
+    <string name="error_email_used">Email sudah terdaftar. Silakan masuk.</string>
+    <string name="error_network">Koneksi gagal. Periksa internet lalu coba lagi.</string>
+    <string name="error_rate_limit">Terlalu banyak percobaan. Coba lagi beberapa saat.</string>
+    <string name="error_disabled">Akun ini dinonaktifkan.</string>
+    <string name="error_provider">Login Email/Password belum aktif di Firebase.</string>
+    <string name="error_auth">Proses gagal. Silakan coba lagi.</string>
+    <string name="session_expired">Silakan login kembali.</string>
+
+    <!-- Navigasi -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_contents">Konten</string>
+    <string name="nav_profile">Profil</string>
+    <string name="back_action">Kembali</string>
+    <string name="retry_action">Coba lagi</string>
+    <string name="cancel_action">Batal</string>
+
+    <!-- Beranda dan profil -->
+    <string name="home_heading">Ruang kreatifmu</string>
+    <string name="home_description">Kelola ide, susun jadwal, dan pantau proses pembuatan kontenmu dalam satu tempat.</string>
+
+    <string name="contents_heading">Rencana konten</string>
+    <string name="contents_description">Temukan dan kelola rencana kontenmu.</string>
+
+    <string name="profile_heading">Akun saya</string>
+    <string name="profile_description">Login sebagai:\n%1$s</string>
+
+    <!-- Ringkasan -->
+    <string name="summary_heading">Ringkasan konten</string>
+    <string name="summary_data">Total konten: %1$d\n\nIde: %2$d\n\nProses: %3$d\n\nSiap unggah: %4$d\n\nTerbit: %5$d</string>
+
+    <!-- Form konten -->
+    <string name="add_content">Tambah konten</string>
+    <string name="edit_content">Edit konten</string>
+
+    <string name="content_title_hint">Judul konten</string>
+    <string name="content_platform_label">Platform</string>
+    <string name="content_category_label">Kategori</string>
+    <string name="content_status_label">Status produksi</string>
+    <string name="content_notes_hint">Catatan atau konsep konten</string>
+
+    <string name="choose_schedule">Pilih tanggal unggah</string>
+    <string name="selected_schedule">Tanggal unggah: %1$s</string>
+
+    <string name="save_content">Simpan konten</string>
+    <string name="save_changes">Simpan perubahan</string>
+    <string name="saving_content">Menyimpan ke server… Pastikan internet aktif.</string>
+
+    <string name="content_saved">Konten berhasil disimpan.</string>
+    <string name="content_updated">Konten berhasil diperbarui.</string>
+
+    <!-- Validasi dan penyimpanan -->
+    <string name="content_title_required">Judul konten wajib diisi.</string>
+    <string name="content_schedule_required">Pilih tanggal unggah terlebih dahulu.</string>
+    <string name="content_save_error">Konten belum berhasil disimpan. Periksa koneksi lalu coba lagi.</string>
+    <string name="content_permission_error">Akun ini tidak memiliki akses untuk menyimpan data. Silakan login kembali.</string>
+
+    <!-- Pilihan platform -->
+    <string-array name="content_platforms">
+        <item>YouTube</item>
+        <item>TikTok</item>
+        <item>Instagram</item>
+        <item>Facebook</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Pilihan kategori -->
+    <string-array name="content_categories">
+        <item>Edukasi</item>
+        <item>Review</item>
+        <item>Affiliate</item>
+        <item>Hiburan</item>
+        <item>Lifestyle</item>
+        <item>Otomotif</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Pilihan status: pertahankan urutan ini -->
+    <string-array name="content_statuses">
+        <item>Ide</item>
+        <item>Proses</item>
+        <item>Siap unggah</item>
+        <item>Terbit</item>
+    </string-array>
+
+    <!-- Pencarian dan filter -->
+    <string name="search_contents">Cari konten…</string>
+    <string name="filter_status_label">Filter status</string>
+
+    <string-array name="content_status_filters">
+        <item>Semua status</item>
+        <item>Ide</item>
+        <item>Proses</item>
+        <item>Siap unggah</item>
+        <item>Terbit</item>
+    </string-array>
+
+    <!-- Kondisi daftar -->
+    <string name="contents_empty">Belum ada konten. Tekan Tambah konten untuk membuatnya.</string>
+    <string name="contents_not_found">Data tidak ditemukan.</string>
+    <string name="contents_load_error">Gagal memuat konten. Periksa koneksi internet lalu coba lagi.</string>
+    <string name="contents_access_error">Akun ini tidak memiliki akses ke data tersebut. Silakan login kembali.</string>
+    <string name="contents_cached">Menampilkan data tersimpan di perangkat. Pembaruan server belum diterima.</string>
+    <string name="contents_cache_empty">Belum ada data tersimpan di perangkat. Hubungkan internet untuk memuat data dari server.</string>
+
+    <!-- Kartu konten -->
+    <string name="content_meta">%1$s • %2$s</string>
+    <string name="content_status_display">Status: %1$s</string>
+    <string name="content_date_display">Jadwal: %1$s</string>
+    <string name="content_date_missing">Belum ditentukan</string>
+
+    <!-- Detail konten -->
+    <string name="detail_heading">Detail konten</string>
+    <string name="detail_body">Platform: %1$s\n\nKategori: %2$s\n\nStatus: %3$s\n\nTanggal unggah: %4$s\n\nCatatan:\n%5$s</string>
+    <string name="notes_empty">Tidak ada catatan.</string>
+    <string name="content_unavailable">Konten tidak ditemukan atau sudah dihapus.</string>
+    <string name="detail_cached">Menampilkan data tersimpan di perangkat. Pembaruan server belum diterima.</string>
+
+    <!-- Hapus konten -->
+    <string name="delete_content">Hapus konten</string>
+    <string name="delete_confirmation_title">Hapus konten ini?</string>
+    <string name="delete_confirmation_message">Konten “%1$s” akan dihapus permanen.</string>
+    <string name="content_deleted">Konten berhasil dihapus.</string>
+    <string name="content_deleting">Menghapus konten… Pastikan internet aktif.</string>
+    <string name="content_delete_error">Konten belum berhasil dihapus. Periksa koneksi lalu coba lagi.</string>
+
+    <!-- Gambar referensi -->
+    <string name="reference_heading">Gambar referensi</string>
+    <string name="reference_description">Pilih gambar sebagai acuan saat membuat konten ini.</string>
+    <string name="choose_reference">Pilih gambar</string>
+    <string name="remove_reference">Lepaskan referensi</string>
+
+    <string name="reference_empty">Belum ada gambar referensi.</string>
+    <string name="reference_loading">Memuat gambar…</string>
+    <string name="reference_ready">Gambar referensi siap digunakan.</string>
+    <string name="reference_error">Gambar tidak dapat dibuka. File mungkin sudah dipindahkan atau dihapus. Silakan pilih gambar kembali.</string>
+    <string name="reference_permission_error">Akses gambar tidak dapat disimpan. Silakan pilih gambar lain.</string>
+    <string name="reference_image_description">Pratinjau gambar referensi konten</string>
+
+    <string name="dashboard_total_label">TOTAL KONTEN</string>
+    <string name="dashboard_hero_description">Satu ruang untuk semua ide besarmu.</string>
+    <string name="dashboard_status_heading">Progres produksi</string>
+    <string name="dashboard_idea_label">Ide</string>
+    <string name="dashboard_progress_label">Dalam proses</string>
+    <string name="dashboard_ready_label">Siap unggah</string>
+    <string name="dashboard_published_label">Sudah terbit</string>
+
+    <string name="brand_initial">K</string>
+    <string name="auth_intro">Ruang untuk ide besarmu.</string>
+    <string name="auth_supporting">Rencanakan, buat, dan kelola konten dalam satu tempat.</string>
+
+    <string name="form_description">Susun detail konten agar proses produksimu lebih terarah.</string>
+    <string name="form_main_section">Informasi utama</string>
+    <string name="form_schedule_section">Jadwal dan progres</string>
+    <string name="form_notes_section">Catatan kreatif</string>
+
+    <string name="kk_profile_description">Kelola akun dan kenali ruang kreatifmu.</string>
+    <string name="kk_profile_name_default">Kreator KontenKu</string>
+    <string name="kk_profile_avatar_default">K</string>
+    <string name="kk_profile_account_label">AKUN KONTENKU</string>
+    <string name="kk_profile_account_heading">Informasi akun</string>
+    <string name="kk_profile_email_label">Alamat email</string>
+    <string name="kk_profile_email_unavailable">Email tidak tersedia</string>
+    <string name="kk_profile_created_label">Bergabung sejak</string>
+    <string name="kk_profile_date_unavailable">Tanggal tidak tersedia</string>
+    <string name="kk_profile_login_label">Metode masuk</string>
+    <string name="kk_profile_login_value">Email dan password</string>
+    <string name="kk_profile_about_label">Tentang KontenKu</string>
+    <string name="kk_profile_about_summary">Satu ruang untuk ide dan rencana kontenmu.</string>
+    <string name="kk_profile_about_message">KontenKu membantu kamu menyusun ide, mengatur jadwal, mencatat kebutuhan produksi, dan memantau progres konten dalam satu tempat.</string>
+    <string name="kk_profile_logout_hint">Kamu dapat masuk kembali menggunakan akun yang sama.</string>
+    <string name="kk_profile_logout_title">Keluar dari akun?</string>
+    <string name="kk_profile_logout_message">Kamu akan kembali ke halaman masuk. Konten yang sudah tersimpan di akunmu tetap tersedia saat kamu masuk kembali.</string>
+    <string name="kk_profile_cancel_action">Batal</string>
+
+    <string name="kk_reference_intro">Tambahkan inspirasi visual untuk membantu proses pembuatan kontenmu.</string>
+    <string name="kk_reference_preview_title">Pratinjau gambar</string>
+    <string name="kk_reference_preview_hint">Gunakan foto, sketsa, atau contoh desain sebagai acuan produksi.</string>
+    <string name="kk_reference_storage_title">Tersimpan di perangkat ini</string>
+    <string name="kk_reference_storage_description">Referensi gambar hanya tersedia di perangkat ini dan tidak disinkronkan ke perangkat lain. Menghapus referensi tidak menghapus gambar asli.</string>
+
+    <string name="detail_schedule_label">Jadwal unggah</string>
+
+    <string name="kk_reference_local_note">Gambar referensi hanya tersedia di perangkat ini. Menghapus referensi dari konten tidak menghapus foto asli.</string>
+
+    <string name="kk_profile_card_caption">AKUN KONTENKU</string>
+    <string name="kk_profile_info_heading">Informasi akun</string>
+    <string name="kk_profile_field_email">Alamat email</string>
+    <string name="kk_profile_field_joined">Bergabung sejak</string>
+    <string name="kk_profile_field_method">Metode masuk</string>
+    <string name="kk_profile_method_email_password">Email dan password</string>
+
+    <!-- KontenKu Design System strings -->
+    <string name="btn_design_system">Design System Page</string>
+    <string name="ds_title">KontenKu Design System</string>
+    <string name="ds_subtitle">Sistem desain KK Studio • Palet warna, komponen, dan core empty states.</string>
+    <string name="ds_section_colors">Palet Warna Utama</string>
+    <string name="ds_section_empty_states">Ilustrasi Core Empty States</string>
+    <string name="ds_empty_contents_title">1. Belum Ada Konten</string>
+    <string name="ds_empty_contents_desc">Tampilan saat ruang kreatif belum memiliki rencana atau ide konten yang dibuat.</string>
+    <string name="ds_empty_search_title">2. Hasil Tidak Ditemukan</string>
+    <string name="ds_empty_search_desc">Tampilan saat kata kunci pencarian atau filter status tidak cocok dengan data apapun.</string>
+    <string name="ds_empty_reference_title">3. Belum Ada Gambar Referensi</string>
+    <string name="ds_empty_reference_desc">Tampilan pada modul referensi visual ketika belum ada gambar terpilih.</string>
+    <string name="ds_empty_error_title">4. Gagal Memuat / Offline</string>
+    <string name="ds_empty_error_desc">Tampilan saat koneksi jaringan bermasalah atau gagal menyinkronkan data dengan server.</string>
+    <string name="ds_section_components">Komponen Antarmuka KK Studio</string>
+
+    <!-- Pengingat Jadwal Konten -->
+    <string name="content_reminder_switch_label">Ingatkan saya pada tanggal unggah</string>
+    <string name="content_reminder_time_hint">Pilih jam pengingat</string>
+    <string name="content_reminder_time_selected">Jam pengingat: %1$02d.%2$02d WIB</string>
+    <string name="notification_channel_name">Pengingat Jadwal Konten</string>
+    <string name="notification_title">Jadwal Unggah Konten</string>
+    <string name="notification_body_format">Hari ini jadwal unggah “%1$s”.</string>
+
+</resources>

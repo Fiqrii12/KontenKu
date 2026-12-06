@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Pengaturan lokal dan hasil build Android
+.idea/
+.gradle/
+.kotlin/
+local.properties
+**/build/
+*.apk
+*.aab
+
+# Kunci dan konfigurasi penandatanganan
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Cadangan layout sebelum perbaikan
+/activity_home_sebelum_perbaikan_*.xml

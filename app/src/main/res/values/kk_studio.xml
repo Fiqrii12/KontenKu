@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="studio_paper">#F8F3EA</color>
+    <color name="studio_surface">#FFFDFA</color>
+    <color name="studio_ink">#211F20</color>
+    <color name="studio_muted">#58534E</color>
+
+    <color name="studio_yellow">#FFD15A</color>
+    <color name="studio_coral">#FF907D</color>
+    <color name="studio_blue">#8AC7FF</color>
+    <color name="studio_mint">#78D9BC</color>
+
+    <attr name="kkStudioFill" format="color" />
+
+    <style name="KKStudioPaper">
+        <item name="kkStudioFill">@color/studio_surface</item>
+    </style>
+
+    <style name="KKStudioYellow">
+        <item name="kkStudioFill">@color/studio_yellow</item>
+    </style>
+
+    <style name="KKStudioCoral">
+        <item name="kkStudioFill">@color/studio_coral</item>
+    </style>
+
+    <style name="KKStudioBlue">
+        <item name="kkStudioFill">@color/studio_blue</item>
+    </style>
+
+    <style name="KKStudioMint">
+        <item name="kkStudioFill">@color/studio_mint</item>
+    </style>
+
+    <style name="KKStudioRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:background">@drawable/bg_kk_studio_card</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">13dp</item>
+    </style>
+
+    <style name="KKStudioRowLabel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/studio_ink</item>
+    </style>
+
+    <style name="KKStudioRowNumber">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/studio_ink</item>
+    </style>
+
+    <style name="KKStudioSearch" parent="ThemeOverlay.AppCompat.Light">
+        <item name="kkStudioFill">@color/studio_surface</item>
+    </style>
+
+    <style name="KKStudioNavIndicator"
+        parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/studio_blue</item>
+    </style>
+
+</resources>

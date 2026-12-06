@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437779435694",
+    "project_id": "kontenku-06",
+    "storage_bucket": "kontenku-06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437779435694:android:7fe06170ae76d4cd1e9d3f",
+        "android_client_info": {
+          "package_name": "com.fiqrialwan.kontenku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0D6p7FIIQQiAtdyS3SAN-o4zzcZAxxDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
